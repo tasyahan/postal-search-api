@@ -1,0 +1,2 @@
+DOCS_USERNAME = "Duaribu26"
+DOCS_PASSWORD = "Duaribu26"
